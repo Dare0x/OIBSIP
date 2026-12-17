@@ -1,0 +1,5 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+
+**/outputs/cleaned_ledger.csv.gz
