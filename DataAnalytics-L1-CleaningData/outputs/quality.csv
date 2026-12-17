@@ -1,0 +1,5 @@
+,before,after
+rows,541909,536641
+missing cells,136534,136491
+duplicate rows,5268,0
+columns matching target dtype,3,8
